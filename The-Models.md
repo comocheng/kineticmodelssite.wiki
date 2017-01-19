@@ -1,1 +1,5 @@
-Qualitative descriptions of the models go here. This is mostly for reference, coming up-to-speed quickly, and also for looking at the project as a whole to decide if changes need to be made here.
+Qualitative descriptions of the models and the data that they hold go here. For reference, coming up-to-speed quickly, and quickly assessing the state of the project.
+
+-----Last updated on 2017-01-19-----
+
+(insert model descriptions here)
