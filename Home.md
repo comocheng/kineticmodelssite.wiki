@@ -1,6 +1,6 @@
 Welcome to the Project Wiki for the Kinetic Models Site!
 
-This will serve as a place in which we can centralize our plans for the wiki. This page will contain an overview of the plan and our current status. Pages on the side will contain current notes on what each file already has as well as what is incomplete or needs to be added.
+This will serve as a place in which we can centralize our plans for the Kinetics Site. This page will contain an overview of the plan and our current status. Pages on the side will contain current notes on what each file already has as well as what is incomplete or needs to be added.
 
 The goal for this website is to add more robust and user-friendly searching functionality for the database of combustion kinetics. Specifically we need to look at the search forms on sites like [PrIMe](http://primekinetics.org/), [NIST](http://kinetics.nist.gov/kinetics/index.jsp), [CloudFlame](https://cloudflame.kaust.edu.sa), and [RESPECTH](http://respecth.chem.elte.hu/respecth/) and try to improve our User Interface and User Experience (UI/UX) based on what they've already done. 
 
