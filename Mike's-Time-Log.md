@@ -4,6 +4,8 @@ This page is just a central place for Mike the U-Grad to log the dates and times
 
 * Wed 2017-01-18, 3pm-5pm @ 009G: Met with Dr. West to discuss the possibility of pursuing the Tier 1 grant opportunity, began annotating the models.py printout.
 
-*Mon 2017-01-23, 3pm-5pm @ 009G: Finished reviewing the models.py file
+* Mon 2017-01-23, 3pm-5pm @ 009G: Finished reviewing the models.py file
 
-*Wed 2017-01-25, 3pm-5pm @ 009G: Posted notes about the models to the wiki, began annotating views.py
+* Wed 2017-01-25, 3pm-5pm @ 009G: Posted notes about the models to the wiki, began annotating views.py
+
+* Thu 2017-01-26, 3pm-5:30pm @ 009G: Took a quick look at the new beta version of rmg.mit.edu. Finished reading the Kinetics Models views. Tried to get a local version of our website working on the Mac with the HDD, but ran into issues with the existing Conda config. Installed the project requirements with Conda on my laptop, and got a local version of the site running.
