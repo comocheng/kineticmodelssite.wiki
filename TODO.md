@@ -1,3 +1,7 @@
-This page will serve as a one-stop To-Do list for the website, with all of the tasks we can think of added in nested lists.
+---Last updated on 2017-01-26---
 
-(That is, once I finish reviewing the models and views themselves)
+TODO:
+
+* Give a comment to the rmg.mit.edu beta site
+* Write a description of the views we have already
+* Use the models graph to brainstorm all the ways to search
