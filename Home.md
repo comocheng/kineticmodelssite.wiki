@@ -4,6 +4,8 @@ This will serve as a place in which we can centralize our plans for the Kinetics
 
 -----------------------------------------------------------------------------------------
 
+**Project Objective Statement**
+
 The goal for this website is to add more robust and user-friendly searching functionality for the database of combustion kinetics. In particular the goals of this project will be focused specifically on the needs of the graduate students within the lab in addition to the goals of the average user from the combustion chemistry community. We intend to look at the search forms on sites like [PrIMe](http://primekinetics.org/), [NIST](http://kinetics.nist.gov/kinetics/index.jsp), [CloudFlame](https://cloudflame.kaust.edu.sa), and [RESPECTH](http://respecth.chem.elte.hu/respecth/) and try to improve our User Interface and User Experience (UI/UX) based on what they've already done. 
 
 This can mean:
@@ -16,5 +18,5 @@ Because the current priority is the searching functionality of the website, a la
 
 At that point we will need to run tests on the website, first for the accuracy and completeness of the search results. One challenge in particular will be writing automated tests using Django's self-testing syntax for the database searches, since the search results themselves may change as more entries are added to the database. A second stage of testing will involve the website's user-friendliness, working closely with the other members of the CoMoChEng group. The goal is to have the new search forms complete and ready for UI/UX feedback by the end of February.
 
-At that point we can transition into  experimenting with styling the website . I am currently studying different tools for creating and manipulating dynamic graphics on webpages. Coming into the lab with no experience with JavaScript and with basic experience with HTML and CSS, I am working independently to become more proficient in web development idioms. I have been pursuing the front-end web development certification on FreeCodeCamp.com, which covers modern HTML/CSS, functional and object-oriented JavaScript, JQuery, and BootStrap. I have also begun reading _Supercharged JavaScript Graphics_, by Raffaele Cecco. I plan to complete both the course and the book by the end of February, so that I am prepared to begin on the redesign of the website's layout at the same time that the new search forms will be complete.
+At that point we can transition into  experimenting with styling the website. I am currently studying different tools for creating and manipulating dynamic graphics on webpages. Coming into the lab with no experience with JavaScript and with basic experience with HTML and CSS, I am working independently to become more proficient in web development idioms. I have been pursuing the front-end web development certification on FreeCodeCamp.com, which covers modern HTML/CSS, JQuery, BootStrap, and functional and object-oriented JavaScript. I have also begun reading _Supercharged JavaScript Graphics_, by Raffaele Cecco. I plan to complete both the online course and the book by the end of February, to coincide with the completion of the new search forms.
 
