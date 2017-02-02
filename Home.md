@@ -4,7 +4,7 @@ This will serve as a place in which we can centralize our plans for the Kinetics
 
 -----------------------------------------------------------------------------------------
 
-The goal for this website is to add more robust and user-friendly searching functionality for the database of combustion kinetics. In particular the goals of this project will be focused specifically on the needs of the graduate students within the lab in addition to the goals of the average user in the combustion chemistry community. We intend to look at the search forms on sites like [PrIMe](http://primekinetics.org/), [NIST](http://kinetics.nist.gov/kinetics/index.jsp), [CloudFlame](https://cloudflame.kaust.edu.sa), and [RESPECTH](http://respecth.chem.elte.hu/respecth/) and try to improve our User Interface and User Experience (UI/UX) based on what they've already done. 
+The goal for this website is to add more robust and user-friendly searching functionality for the database of combustion kinetics. In particular the goals of this project will be focused specifically on the needs of the graduate students within the lab in addition to the goals of the average user from the combustion chemistry community. We intend to look at the search forms on sites like [PrIMe](http://primekinetics.org/), [NIST](http://kinetics.nist.gov/kinetics/index.jsp), [CloudFlame](https://cloudflame.kaust.edu.sa), and [RESPECTH](http://respecth.chem.elte.hu/respecth/) and try to improve our User Interface and User Experience (UI/UX) based on what they've already done. 
 
 This can mean:
 * Expanding the database search forms to allow for greater searching flexibility;
