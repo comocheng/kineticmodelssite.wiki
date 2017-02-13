@@ -17,3 +17,13 @@ This page is just a central place for Mike the U-Grad to log the dates and times
 * Wed 2017-02-01, 3:15pm-4:45pm @ 009G: Finished Chp 3, started Chp 4 of Django Unleashed
 
 * Wed 2017-02-01, 8pm-12am @ Home: Finished Chp 4 of Django Unlesahed
+
+* Thu 2017-02-02, 3pm @ 009G: (I forgot what I did today, so I'll have to double check this later)
+
+* Mon 2017-02-06: Chps 5 and 6 of Django Unleashed, drew some layout templates for future UIs
+
+* Wed 2017-02-08, 3:15pm-3:45pm @ 009G: Met with Nate to discuss his needs for searching the new Kinetics Models database
+
+* Thu 2017-02-09: Mike was in the hospital :'(
+
+* Mon 2017-02-13, 3:15pm-4:20pm @ 009G: Reviewed notes on Nate's search requests and transcribed them to the Wiki, worked on generating forms for the basic searches he needs
