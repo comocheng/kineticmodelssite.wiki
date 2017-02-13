@@ -20,7 +20,7 @@ This page is just a central place for Mike the U-Grad to log the dates and times
 
 * Thu 2017-02-02, 3pm @ 009G: (I forgot what I did today, so I'll have to double check this later)
 
-* Mon 2017-02-06: Chps 5 and 6 of Django Unleashed, drew some layout templates for future UIs
+* Mon 2017-02-06, 3pm-5pm @ 009G: Chps 5 and 6 of Django Unleashed, drew some layout templates for future UIs
 
 * Wed 2017-02-08, 3:15pm-3:45pm @ 009G: Met with Nate to discuss his needs for searching the new Kinetics Models database
 
