@@ -1,3 +1,5 @@
+**UPDATE: We just merged the hamza-khan branch into the Master branch. More info to come soon.**
+
 Welcome to the Project Wiki for the Kinetic Models Site!
 
 This will serve as a place in which we can centralize our plans for the Kinetics Site. This page will contain an overview of the plan and our current status. Pages on the side will contain current notes on what each file already has as well as what is incomplete or needs to be added.
