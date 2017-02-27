@@ -37,3 +37,11 @@ Here is a table of the current views, mapped to the left to their URL Patterns, 
 | reactionView | ReactionView.as_view | reactionView.html |
 | reactionEditor | ReactionEditor.as_view | reactionEditor.html |
 | reactionSearch | ReactionSearch.as_view | reactionSearch.html |
+| **OTHER/HELPERS** | | |
+| authorAutocomplete | AuthorAutocomplete.as_view | None |
+| sourceAutocomplete | SourceAutocomplete.as_view | None |
+| speciesAutocomplete | SpeciesAutocomplete.as_view | None |
+| None | SMILESHelper | None |
+| None | loadSpecies | None |
+| None | loadThermo | None |
+| None | convertFormula | None |
