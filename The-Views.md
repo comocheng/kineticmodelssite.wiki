@@ -10,6 +10,7 @@ Here is a table of the current views, mapped to the left to their URL Patterns, 
 
 | URL Pattern Name | View Name (views.{}) | Template  (.html)|
 |---|---|---|
+| **INDEX** | | |
 | kineticmodelsSiteHome | .index | index.html |
 | **SOURCES** | | |
 | bibliography | .SourceListview.as_view | sourceList.html |
