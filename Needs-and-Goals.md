@@ -8,5 +8,5 @@ Nate is mostly interested in the graphing capabilities of the website so far. He
 
 He would also like the ability to take a graph of all models for a certain reaction (natural log of K vs Temp) and selectively remove one or more reactions and watch how that affects the average.
 
-In terms of useful searches, he feels that the most useful parameters to search by would be reaction, source, year of publication, and author.
+In terms of useful searches, he feels that the most useful parameters to search by would be **reaction, source, year of publication, and author.**
 
