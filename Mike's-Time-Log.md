@@ -27,3 +27,7 @@ This page is just a central place for Mike the U-Grad to log the dates and times
 * Thu 2017-02-09: Mike was in the hospital :'(
 
 * Mon 2017-02-13, 3:15pm-4:20pm @ 009G: Reviewed notes on Nate's search requests and transcribed them to the Wiki, worked on generating forms for the basic searches he needs
+
+* Mon and Wed of week of 02-19: Did some odd hours... After merging the hamza branch I went through and made a table of all the current views, url patterns, and templates
+
+* Mon 2017-02-27, 2:30-4:30pm @ 009G: 
