@@ -30,4 +30,6 @@ This page is just a central place for Mike the U-Grad to log the dates and times
 
 * Mon and Wed of week of 02-19: Did some odd hours... After merging the hamza branch I went through and made a table of all the current views, url patterns, and templates
 
-* Mon 2017-02-27, 2:30-4:30pm @ 009G: 
+* Mon 2017-02-27, 2:30-4:30pm @ 009G: ...
+
+* Mon 2017-03-13, 1:30pm-3pm @ 009G: ...
