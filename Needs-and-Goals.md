@@ -1,4 +1,6 @@
-Last updated on 2017-02-13
+Last updated on 2017-04-03
+
+Before we can even think about adding data visualizations we need working examples of Kinetic Models. So to that end I need to write a script to create and import Kinetic Models. This currently requires the creation of several new Kinetics model types (Arrhenius, Chebyshev, etc.,). Only when actual Kinetic Models are in the database can we then write search functions and good visualizations for Kinetic model detail views.
 
 ---------------------------------------------------------------
 
