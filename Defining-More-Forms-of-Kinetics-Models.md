@@ -20,7 +20,7 @@ We currently have a Django model for Arrhenius kinetics. However, we need to mak
    - maximum pressure
    - comment
 
-  - PDepArrhenius
+ - PDepArrhenius
    - List of Pressures
    - List of Arrhenius model instances (ordered to match each pressure)
    - Dictionary of chemical species vs efficiencies
