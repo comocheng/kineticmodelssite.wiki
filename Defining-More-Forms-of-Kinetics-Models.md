@@ -20,19 +20,19 @@ We currently have a Django model for Arrhenius kinetics. However, we need to mak
    - maximum pressure
    - comment
 
- - MultiArrhenius
-   - List of Arrhenius model instances
+  - PDepArrhenius
+   - List of Pressures
+   - List of Arrhenius model instances (ordered to match each pressure)
+   - Dictionary of chemical species vs efficiencies
+   - Reaction order (???)
    - minimum temperature
    - maximum temperature
    - minimum pressure
    - maximum pressure
    - comment
 
- - PDepArrhenius
-   - List of Pressures
-   - List of Arrhenius model instances (ordered to match each pressure)
-   - Dictionary of chemical species vs efficiencies
-   - Reaction order (???)
+- MultiArrhenius
+   - List of Arrhenius model instances
    - minimum temperature
    - maximum temperature
    - minimum pressure
