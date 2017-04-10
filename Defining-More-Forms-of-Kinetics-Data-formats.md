@@ -1,4 +1,4 @@
-We currently have a Django model for Arrhenius kinetics. However, we need to make the following Kinetics models available as well:
+We currently have a Django model for Arrhenius kinetics. However, we need to make the following Kinetics Data formats available as well:
 
  - KineticsData
    - Array of Temp Data
