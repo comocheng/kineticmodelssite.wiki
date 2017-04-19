@@ -14,3 +14,7 @@ At that point we will need to run tests on the website, first for the accuracy a
 
 At that point we can transition into  experimenting with styling the website. I am currently studying different tools for creating and manipulating dynamic graphics on webpages. Coming into the lab with no experience with JavaScript and with basic experience with HTML and CSS, I am working independently to become more proficient in web development idioms. I have been pursuing the front-end web development certification on FreeCodeCamp.com, which covers modern HTML/CSS, JQuery, BootStrap, and functional and object-oriented JavaScript. I have also begun reading _Supercharged JavaScript Graphics_, by Raffaele Cecco. I plan to complete both the online course and the book by the end of February, to coincide with the completion of the new search forms.
 
+
+***
+Just leaving this here... 
+* The prime warehouse is now located at http://warehouse.cki-know.org/depository/
