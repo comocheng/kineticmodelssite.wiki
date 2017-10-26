@@ -1,4 +1,4 @@
----Last updated on 2017-02-16---
+---Last updated on 2017-10-26---
 
 Steps to get the site up and running locally.
 
