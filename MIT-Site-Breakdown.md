@@ -7,4 +7,4 @@
 ## Getting Adjacency List from Identifier
 * resolve() in moleculeSearch.html GET request to database/adjacencylist URL
 * URL directs to getAdjacencyList() view which queries NCI URL for smiles
-* molecule.fromSMILES().toAdjacencyList
+* molecule.fromSMILES().toAdjacencyList()
