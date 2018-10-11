@@ -1,8 +1,8 @@
-# Goals
+# Plan
 * Merge kineticmodelssite schema
 * Rewrite molecule search and kinetics search views using models
-  * (?) Should NCI Chemical Identifier be used?
-  * (?) What should be displayed after pressing "Draw Molecule"?
+  * Query names, Species InChi, then SMILES; NCI resolver after
+  * Convert models to rmg_object so MIT code can render
   * Display data in tables
 * Rewrite importing tools with Django database tools
 * Set up admin page
