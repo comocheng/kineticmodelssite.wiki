@@ -7,3 +7,7 @@
 - [ ] Rewrite importing tools with Django database tools
 - [ ] Set up admin page
 - [ ] Add user functionality from MIT site
+
+## Questions
+* Why does an Isomer have many Species?
+* Why does a Species have an InChi key?
