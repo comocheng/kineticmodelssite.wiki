@@ -8,7 +8,7 @@
 - [ ] Set up admin page
 - [ ] Add user functionality from MIT site
 
-## Questions
+## KAQ (Kian's Asked Questions)
 * Why does an Isomer have many Species?
   * Ex. butanol, 1-butanol, 2-butanol:
         butanol could be 1-butanol or 2-butanol, so it shares isomers with more specifically labeled species
