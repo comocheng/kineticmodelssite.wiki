@@ -18,3 +18,59 @@ At that point we can transition into  experimenting with styling the website. I 
 ***
 Just leaving this here... 
 * The prime warehouse is now located at http://warehouse.cki-know.org/depository/
+
+
+***
+From Importer / Database Meeting on 5.28.2019
+
+General ToDo:
+- Update RMG-Models to be readable thermo and kinetic libraries using the current branch of RMG
+  - Use a version of RMG-2.4.0 to read in Chemkin files with species dictionaries to parse everything in
+  - Edit RMG source code to solve errors that we come across
+    - Expected to run into issues with 3 and 4 body reactions
+    - Possible pull requests:
+      - [ ] Adding 3 and 4 body reactions (and whatever is needed to read in all Chemkin files assuming we know the species)
+      - [ ] Adding in methods to interpret the species and guessing of unknown species
+        - Possibly done by rewriting or attempting to merge in old code
+- Create Django Database
+  - [ ]  Port over Kian's Models / make our own
+    - Reach out to Kian and possibly cherry pick what all we need
+  - [ ] Extract info we need from an updated model and formally make a lite version of the database for testing website front end
+  - [ ] Extract info from the rest of the updated models to make the full version of the database
+- Website functionality / design
+  - Changes to website templates
+    - Molecule searches:
+      - `All models with X in them`
+    - Thermo search results: (tabular)
+      - Model Name
+      - Reference (leading to a Reference page)
+      - Species Name / Number in the model
+      - Delta H and S @ 298 K
+      - Cp at a specific temperature or at a range of temperatures
+      - Thermo (leading to a Thermo page)
+    - Kinetics search:
+      - `All reactions with X in them` feature rather than exact match to given reactants
+    - Kinetics search results: (tabular)
+      - Model Name
+      - Reference (leading to a Reference page)
+      - Reaction Name / Number in the model
+      - Kinetics Type
+      - k @ 1000, 2000 K and @ 1 bar, 10 bar
+      - Kinetics (leading to a Kinetics page)
+    - Reference search results: (tabular)
+      - year
+      - author(s)
+      - facility, location
+      - containing species
+  - Aesthetics
+    - Branding 
+    - Figure design 
+  - Submitting models:
+    - Validation (using PyKED's tools?)
+    - Related to Chao's Google Summer of Code
+      - Find bugs in Cantera and Chemkin input files and help users address them
+  - AutoTST
+    - `Would you like to submit this reaction to AutoTST?`
+- Stories
+  - Come up with a list of stories that describe what users might want to do with our website
+  - Turn these stories into features
